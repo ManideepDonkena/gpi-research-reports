@@ -1,0 +1,14 @@
+{
+  "sessionId": "sub_1037",
+  "groundTruth": "Sattva",
+  "metadata": {
+    "totalTimeMs": 46973,
+    "totalCursorDistPx": 5324,
+    "totalAnswerChanges": 1
+  },
+  "explicitScores": {
+    "Sattva": 4.186809206199803,
+    "Rajas": 3.0960956316566026,
+    "Tamas": 2.6631276392384495
+  }
+}
